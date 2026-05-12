@@ -1,0 +1,9 @@
+{
+  "result": {
+    "id": "o_456",
+    "customer_id": "c_123",
+    "delivered_days_ago": 45,
+    "amount_usd": 129
+  }
+}
+
